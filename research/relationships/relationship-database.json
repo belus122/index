@@ -1,0 +1,682 @@
+{
+ "schema_version": "1.0",
+ "generated": "2026-12-12",
+ "notes": [
+  "direction은 mutual(쌍방) / one-way(from→to 한쪽)로 구분",
+  "knows_sanghyeon_is_yoil은 이 관계에서 '상대'가 김상현=한요일을 아는지. None은 UNKNOWN/해당 없음",
+  "changes는 시간순 변화",
+  "verification_status NAMU_ONLY = 나무위키 한 출처에서만 확인. 원작과 대조하지 않음",
+  "일방(one-way)으로 표기한 관계도 상대의 감정이 UNKNOWN일 수 있음"
+ ],
+ "relationships": [
+  {
+   "id": "R001",
+   "from": "한요일",
+   "to": "한유연",
+   "direction": "mutual",
+   "type": "기획사 실장-연습생, 보호자 비슷한 관계",
+   "changes": [
+    "초반: 실험 대상, 내버릴 수 있는 패로 봄",
+    "과로로 쓰러진 뒤: 딸처럼 챙김",
+    "67~68화: 상현에게 사원증, 신분 관리"
+   ],
+   "knows_sanghyeon_is_yoil": true,
+   "source_file": "characters/main/hanyuyeon.md",
+   "confidence": "COMMUNITY",
+   "verification_status": "NAMU_ONLY",
+   "note": "유연은 요일만 원하고 상현은 책임지지 않는다고 선을 그음"
+  },
+  {
+   "id": "R002",
+   "from": "김상현",
+   "to": "이루하",
+   "direction": "mutual",
+   "type": "거래→호감→고백(상현의 호감 자각 43화)",
+   "changes": [
+    "18화 거래",
+    "28~34화 신뢰, 이루하의 거짓 고백",
+    "43화 진심 고백, 라이벌 선언"
+   ],
+   "knows_sanghyeon_is_yoil": false,
+   "source_file": "characters/main/iruha.md",
+   "confidence": "COMMUNITY",
+   "verification_status": "NAMU_ONLY",
+   "note": ""
+  },
+  {
+   "id": "R003",
+   "from": "한요일",
+   "to": "이루하",
+   "direction": "mutual",
+   "type": "멘토-제자→연적 의식→라이벌",
+   "changes": [
+    "18화 코칭",
+    "34화 이후 연적으로 오인, 혹독한 훈련",
+    "41화 개인 무대 이후 인정",
+    "43화 업계 라이벌"
+   ],
+   "knows_sanghyeon_is_yoil": false,
+   "source_file": "characters/main/iruha.md",
+   "confidence": "COMMUNITY",
+   "verification_status": "NAMU_ONLY",
+   "note": "이루하는 상현=요일을 모름"
+  },
+  {
+   "id": "R004",
+   "from": "한요일",
+   "to": "박소애",
+   "direction": "mutual",
+   "type": "고교 후배(상현)-연습생 동료",
+   "changes": [
+    "초반 요일이 회피",
+    "상현으로 만났을 때 소애가 못 알아봄 → 오해",
+    "오해가 풀린 뒤 요일이 어려워함",
+    "56화 소애가 요일 언니로 호칭 변경",
+    "71화 소애가 상현이 아이돌을 포기했다는 소식을 서영에게서 들음"
+   ],
+   "knows_sanghyeon_is_yoil": false,
+   "source_file": "characters/main/parksoae.md",
+   "confidence": "COMMUNITY",
+   "verification_status": "NAMU_ONLY",
+   "note": ""
+  },
+  {
+   "id": "R005",
+   "from": "박소애",
+   "to": "김상현",
+   "direction": "one-way",
+   "type": "선망/연심에 가까운 감정(위키 서술)",
+   "changes": [
+    "고교 시절 잘생긴 사람이라고 평함",
+    "상현 이름에 반응(35화)",
+    "71화 상현과 만남"
+   ],
+   "knows_sanghyeon_is_yoil": null,
+   "source_file": "characters/main/parksoae.md",
+   "confidence": "COMMUNITY",
+   "verification_status": "NAMU_ONLY",
+   "note": "상현 쪽은 소애를 잘 따르던 후배로 앎. 일방 여부는 '연심'의 해석에 달림"
+  },
+  {
+   "id": "R006",
+   "from": "한요일",
+   "to": "배효정",
+   "direction": "mutual",
+   "type": "첫 친구, 선후배",
+   "changes": [
+    "9화 계약 후 호의",
+    "5~6월 같은 팀",
+    "효정이 요일을 '가장 예쁜 사람'으로 봄"
+   ],
+   "knows_sanghyeon_is_yoil": false,
+   "source_file": "characters/main/baehyojeong.md",
+   "confidence": "COMMUNITY",
+   "verification_status": "NAMU_ONLY",
+   "note": ""
+  },
+  {
+   "id": "R007",
+   "from": "한요일",
+   "to": "정수련",
+   "direction": "mutual",
+   "type": "적대적 경쟁",
+   "changes": [
+    "4화 첫날 시비",
+    "35화 이후 이간질",
+    "41화 같은 곡 개인 무대",
+    "65~70화 6월 월평 공동 1위"
+   ],
+   "knows_sanghyeon_is_yoil": false,
+   "source_file": "characters/main/jungsuryeon.md",
+   "confidence": "COMMUNITY",
+   "verification_status": "NAMU_ONLY",
+   "note": "요일은 수련의 노력은 인정"
+  },
+  {
+   "id": "R008",
+   "from": "정수련",
+   "to": "이루하",
+   "direction": "one-way",
+   "type": "롤모델",
+   "changes": [
+    "이루하를 카피"
+   ],
+   "knows_sanghyeon_is_yoil": null,
+   "source_file": "characters/main/jungsuryeon.md",
+   "confidence": "COMMUNITY",
+   "verification_status": "NAMU_ONLY",
+   "note": "이루하는 수련을 의식하지 않음. 5월 월평 구견우 평에서 수련이 '카피'로 읽힘"
+  },
+  {
+   "id": "R009",
+   "from": "사토 이즈미",
+   "to": "이루하",
+   "direction": "one-way",
+   "type": "최애 팬심",
+   "changes": [
+    "이루하를 따라 플라우드에 옴",
+    "36화 은퇴 기사에 충격",
+    "복귀 소식에 회복"
+   ],
+   "knows_sanghyeon_is_yoil": null,
+   "source_file": "characters/main/satoizumi.md",
+   "confidence": "COMMUNITY",
+   "verification_status": "NAMU_ONLY",
+   "note": "이루하가 이즈미의 팬심을 아는지 UNKNOWN"
+  },
+  {
+   "id": "R010",
+   "from": "한요일",
+   "to": "사토 이즈미",
+   "direction": "mutual",
+   "type": "덕질 친구→오해→서먹→재오해",
+   "changes": [
+    "이루하 이야기로 친해짐",
+    "36화 수련의 이간질",
+    "6월 월평 후 화해 직전에 이루하의 문자로 다시 오해"
+   ],
+   "knows_sanghyeon_is_yoil": false,
+   "source_file": "characters/main/satoizumi.md",
+   "confidence": "COMMUNITY",
+   "verification_status": "NAMU_ONLY",
+   "note": ""
+  },
+  {
+   "id": "R011",
+   "from": "한요일",
+   "to": "이원진",
+   "direction": "mutual",
+   "type": "데뷔조 선배-후배 같은 친구",
+   "changes": [
+    "48화부터 같은 연습실",
+    "야간 연습",
+    "친해짐"
+   ],
+   "knows_sanghyeon_is_yoil": false,
+   "source_file": "characters/main/leewonjin.md",
+   "confidence": "COMMUNITY",
+   "verification_status": "NAMU_ONLY",
+   "note": ""
+  },
+  {
+   "id": "R012",
+   "from": "이원진",
+   "to": "김상현",
+   "direction": "mutual",
+   "type": "오락실에서 만난 펌프 대결 상대",
+   "changes": [
+    "45화 무렵 펌프 대결·하이파이브",
+    "70화 재회 때 알아봄"
+   ],
+   "knows_sanghyeon_is_yoil": false,
+   "source_file": "characters/main/leewonjin.md",
+   "confidence": "COMMUNITY",
+   "verification_status": "NAMU_ONLY",
+   "note": "원진은 상현과 요일을 연결하지 않음"
+  },
+  {
+   "id": "R013",
+   "from": "한요일",
+   "to": "오민지",
+   "direction": "mutual",
+   "type": "티키타카 → 거리 두기 → 호감 유지",
+   "changes": [
+    "5월 C팀 협업",
+    "뒤풀이 후 가까워짐",
+    "5월 월평 후 무리로 복귀",
+    "6월 사진을 부러워함"
+   ],
+   "knows_sanghyeon_is_yoil": false,
+   "source_file": "characters/main/ohminji.md",
+   "confidence": "COMMUNITY",
+   "verification_status": "NAMU_ONLY",
+   "note": ""
+  },
+  {
+   "id": "R014",
+   "from": "차공원",
+   "to": "김상현",
+   "direction": "mutual",
+   "type": "학원 동기, 지인",
+   "changes": [
+    "학원에서 만남",
+    "재회(12~13화)",
+    "공원은 친구로 봄, 상현은 비호감"
+   ],
+   "knows_sanghyeon_is_yoil": true,
+   "source_file": "characters/main/chagongwon.md",
+   "confidence": "COMMUNITY",
+   "verification_status": "NAMU_ONLY",
+   "note": "공원은 51~52화에 정체를 알아챔"
+  },
+  {
+   "id": "R015",
+   "from": "차공원",
+   "to": "한요일",
+   "direction": "one-way",
+   "type": "관심→정체 인식→보호",
+   "changes": [
+    "첫 만남 후 호감",
+    "51화 이후 동일인으로 확신",
+    "정체를 감춰 줌"
+   ],
+   "knows_sanghyeon_is_yoil": true,
+   "source_file": "characters/main/chagongwon.md",
+   "confidence": "COMMUNITY",
+   "verification_status": "NAMU_ONLY",
+   "note": ""
+  },
+  {
+   "id": "R016",
+   "from": "김상현",
+   "to": "오백준",
+   "direction": "mutual",
+   "type": "대표-연습생, 든든한 어른",
+   "changes": [
+    "영입 설득",
+    "징계위 신원 보증"
+   ],
+   "knows_sanghyeon_is_yoil": true,
+   "source_file": "characters/supporting/ohbaekjun.md",
+   "confidence": "COMMUNITY",
+   "verification_status": "NAMU_ONLY",
+   "note": ""
+  },
+  {
+   "id": "R017",
+   "from": "한요일",
+   "to": "구견우",
+   "direction": "mutual",
+   "type": "프로듀서의 높은 평가",
+   "changes": [
+    "5월 첫 월평 이후 주목",
+    "6월 개인 무대에서 안목이 틀렸다고 인정",
+    "의도적 지연 해석은 추정"
+   ],
+   "knows_sanghyeon_is_yoil": false,
+   "source_file": "characters/supporting/gugyeonwoo.md",
+   "confidence": "COMMUNITY",
+   "verification_status": "NAMU_ONLY",
+   "note": "구견우는 '어디서 본 듯하다'며 의심 중"
+  },
+  {
+   "id": "R018",
+   "from": "한요일",
+   "to": "심하연",
+   "direction": "mutual",
+   "type": "보컬 디렉터-학생",
+   "changes": [
+    "41화 남자 발성 지적",
+    "46화부터 보컬 지도",
+    "50~53화 발성과 말투 교정"
+   ],
+   "knows_sanghyeon_is_yoil": false,
+   "source_file": "characters/supporting/simhayeon.md",
+   "confidence": "COMMUNITY",
+   "verification_status": "NAMU_ONLY",
+   "note": ""
+  },
+  {
+   "id": "R019",
+   "from": "한요일",
+   "to": "송다비",
+   "direction": "mutual",
+   "type": "언니-동생 같은 친구",
+   "changes": [
+    "47화 위로받음",
+    "따라다님",
+    "요일은 피곤해하며 츳코미"
+   ],
+   "knows_sanghyeon_is_yoil": false,
+   "source_file": "characters/supporting/songdabi.md",
+   "confidence": "COMMUNITY",
+   "verification_status": "NAMU_ONLY",
+   "note": ""
+  },
+  {
+   "id": "R020",
+   "from": "송다비",
+   "to": "현유리",
+   "direction": "one-way",
+   "type": "무시당함→반감",
+   "changes": [
+    "랩이 겹쳐 견제당함",
+    "46~47화 뒷담"
+   ],
+   "knows_sanghyeon_is_yoil": null,
+   "source_file": "characters/supporting/songdabi.md",
+   "confidence": "COMMUNITY",
+   "verification_status": "NAMU_ONLY",
+   "note": "유리는 다비를 만만하게 봄(일방적 위계)"
+  },
+  {
+   "id": "R021",
+   "from": "현유리",
+   "to": "정수련",
+   "direction": "one-way",
+   "type": "추종",
+   "changes": [
+    "선배를 따르며 존댓말"
+   ],
+   "knows_sanghyeon_is_yoil": null,
+   "source_file": "characters/supporting/hyunyuri.md",
+   "confidence": "COMMUNITY",
+   "verification_status": "NAMU_ONLY",
+   "note": ""
+  },
+  {
+   "id": "R022",
+   "from": "오민지",
+   "to": "현유리",
+   "direction": "mutual",
+   "type": "절친",
+   "changes": [
+    "45화 민지가 연습생을 그만두려 했을 때 유리가 붙잡음"
+   ],
+   "knows_sanghyeon_is_yoil": null,
+   "source_file": "characters/main/ohminji.md",
+   "confidence": "COMMUNITY",
+   "verification_status": "NAMU_ONLY",
+   "note": ""
+  },
+  {
+   "id": "R023",
+   "from": "이무영",
+   "to": "한요일",
+   "direction": "one-way",
+   "type": "동경 + 부담",
+   "changes": [
+    "5월에 요일의 피드백을 보고 멋있다고 생각",
+    "6월 요일이 여성스러워지자 실망",
+    "사과 후 동경"
+   ],
+   "knows_sanghyeon_is_yoil": false,
+   "source_file": "characters/supporting/leemuyoung.md",
+   "confidence": "COMMUNITY",
+   "verification_status": "NAMU_ONLY",
+   "note": "요일은 무영이 자신을 동경하는 것을 앎(불분명)"
+  },
+  {
+   "id": "R024",
+   "from": "김하얀",
+   "to": "이무영",
+   "direction": "mutual",
+   "type": "또래 친구(하얀이 언니)",
+   "changes": [
+    "잔소리 vs 귀여워함"
+   ],
+   "knows_sanghyeon_is_yoil": null,
+   "source_file": "characters/supporting/kimhayan.md",
+   "confidence": "COMMUNITY",
+   "verification_status": "NAMU_ONLY",
+   "note": ""
+  },
+  {
+   "id": "R025",
+   "from": "김하얀",
+   "to": "배효정",
+   "direction": "one-way",
+   "type": "의지",
+   "changes": [
+    "6월 C팀에서 맏언니에게 의지"
+   ],
+   "knows_sanghyeon_is_yoil": null,
+   "source_file": "characters/supporting/kimhayan.md",
+   "confidence": "COMMUNITY",
+   "verification_status": "NAMU_ONLY",
+   "note": ""
+  },
+  {
+   "id": "R026",
+   "from": "배효정",
+   "to": "정수련",
+   "direction": "one-way",
+   "type": "과거에는 챙겨줌 → 수련이 일방적으로 미워함",
+   "changes": [
+    "수련이 신입일 때 효정이 챙김(65화 회상)",
+    "현재 사이가 틀어짐"
+   ],
+   "knows_sanghyeon_is_yoil": null,
+   "source_file": "characters/main/baehyojeong.md",
+   "confidence": "COMMUNITY",
+   "verification_status": "NAMU_ONLY",
+   "note": "이유 UNKNOWN"
+  },
+  {
+   "id": "R027",
+   "from": "문정아",
+   "to": "박소애",
+   "direction": "mutual",
+   "type": "동갑 단짝",
+   "changes": [
+    "소애를 챙김",
+    "71화 응원"
+   ],
+   "knows_sanghyeon_is_yoil": null,
+   "source_file": "characters/supporting/moonjeonga.md",
+   "confidence": "COMMUNITY",
+   "verification_status": "NAMU_ONLY",
+   "note": ""
+  },
+  {
+   "id": "R028",
+   "from": "코트니",
+   "to": "올리비아",
+   "direction": "mutual",
+   "type": "오랜 친구, 룸메이트",
+   "changes": [
+    "함께 퇴소"
+   ],
+   "knows_sanghyeon_is_yoil": null,
+   "source_file": "characters/supporting/courtney.md",
+   "confidence": "COMMUNITY",
+   "verification_status": "NAMU_ONLY",
+   "note": ""
+  },
+  {
+   "id": "R029",
+   "from": "올리비아",
+   "to": "현유리",
+   "direction": "mutual",
+   "type": "앙숙에서 미운 정으로",
+   "changes": [
+    "5월 D팀 충돌",
+    "46화 이별 포옹"
+   ],
+   "knows_sanghyeon_is_yoil": null,
+   "source_file": "characters/supporting/olivia.md",
+   "confidence": "COMMUNITY",
+   "verification_status": "NAMU_ONLY",
+   "note": ""
+  },
+  {
+   "id": "R030",
+   "from": "코트니",
+   "to": "한요일",
+   "direction": "one-way",
+   "type": "고마움",
+   "changes": [
+    "5월 C팀에서 챙김받음",
+    "인형 선물"
+   ],
+   "knows_sanghyeon_is_yoil": false,
+   "source_file": "characters/supporting/courtney.md",
+   "confidence": "COMMUNITY",
+   "verification_status": "NAMU_ONLY",
+   "note": ""
+  },
+  {
+   "id": "R031",
+   "from": "마나오",
+   "to": "사토 이즈미",
+   "direction": "one-way",
+   "type": "선배에게 혹독한 지도를 받음",
+   "changes": [
+    "5월 B팀"
+   ],
+   "knows_sanghyeon_is_yoil": null,
+   "source_file": "characters/supporting/manao.md",
+   "confidence": "COMMUNITY",
+   "verification_status": "NAMU_ONLY",
+   "note": ""
+  },
+  {
+   "id": "R032",
+   "from": "하진영",
+   "to": "정수련",
+   "direction": "one-way",
+   "type": "6월 C팀에서 항의",
+   "changes": [
+    "64화 하얀을 위해 항의"
+   ],
+   "knows_sanghyeon_is_yoil": null,
+   "source_file": "characters/supporting/hajinyoung.md",
+   "confidence": "COMMUNITY",
+   "verification_status": "NAMU_ONLY",
+   "note": ""
+  },
+  {
+   "id": "R033",
+   "from": "김상현",
+   "to": "은서영",
+   "direction": "mutual",
+   "type": "고교 친구, 신뢰",
+   "changes": [
+    "고교 때 가까움",
+    "자퇴 후에도 연락",
+    "45화 방문"
+   ],
+   "knows_sanghyeon_is_yoil": false,
+   "source_file": "characters/supporting/eunseoyoung.md",
+   "confidence": "COMMUNITY",
+   "verification_status": "NAMU_ONLY",
+   "note": ""
+  },
+  {
+   "id": "R034",
+   "from": "은서영",
+   "to": "박소애",
+   "direction": "mutual",
+   "type": "어릴 적부터 친한 후배",
+   "changes": [
+    "55~56화 회상",
+    "71화 소식 전달"
+   ],
+   "knows_sanghyeon_is_yoil": false,
+   "source_file": "characters/supporting/eunseoyoung.md",
+   "confidence": "COMMUNITY",
+   "verification_status": "NAMU_ONLY",
+   "note": ""
+  },
+  {
+   "id": "R035",
+   "from": "차공원",
+   "to": "백상현",
+   "direction": "mutual",
+   "type": "동갑 그룹 멤버",
+   "changes": [
+    "48화 추리를 무시",
+    "52화 니킥"
+   ],
+   "knows_sanghyeon_is_yoil": null,
+   "source_file": "characters/supporting/blueplanet-members.md",
+   "confidence": "COMMUNITY",
+   "verification_status": "NAMU_ONLY",
+   "note": ""
+  },
+  {
+   "id": "R036",
+   "from": "오승도",
+   "to": "오민지",
+   "direction": "one-way",
+   "type": "추정 남매",
+   "changes": [
+    "40화 민지의 애교를 못 보는 반응"
+   ],
+   "knows_sanghyeon_is_yoil": null,
+   "source_file": "characters/supporting/blueplanet-members.md",
+   "confidence": "INFERENCE",
+   "verification_status": "NAMU_ONLY",
+   "note": "공식 미확인"
+  },
+  {
+   "id": "R037",
+   "from": "한 이사",
+   "to": "김상현",
+   "direction": "one-way",
+   "type": "관심(요일 쪽 관심 포함)",
+   "changes": [
+    "징계위에서 '소중하신가 보네요' 발언"
+   ],
+   "knows_sanghyeon_is_yoil": true,
+   "source_file": "characters/supporting/parang-staff.md",
+   "confidence": "INFERENCE",
+   "verification_status": "NAMU_ONLY",
+   "note": "정체를 아는지는 추측"
+  },
+  {
+   "id": "R038",
+   "from": "전영웅",
+   "to": "한요일",
+   "direction": "one-way",
+   "type": "호감",
+   "changes": [
+    "38화 편지",
+    "상현에게 변신을 요구"
+   ],
+   "knows_sanghyeon_is_yoil": true,
+   "source_file": "characters/minor/minor-characters.md",
+   "confidence": "COMMUNITY",
+   "verification_status": "NAMU_ONLY",
+   "note": ""
+  },
+  {
+   "id": "R039",
+   "from": "이루하",
+   "to": "유희나",
+   "direction": "one-way",
+   "type": "유희나가 친근하게 연락",
+   "changes": [
+    "67화 카톡",
+    "68화 쇼케이스 사진"
+   ],
+   "knows_sanghyeon_is_yoil": null,
+   "source_file": "characters/supporting/yuhuina.md",
+   "confidence": "COMMUNITY",
+   "verification_status": "NAMU_ONLY",
+   "note": "이루하의 감정은 UNKNOWN"
+  },
+  {
+   "id": "R040",
+   "from": "키키",
+   "to": "이루하",
+   "direction": "one-way",
+   "type": "악성 집착",
+   "changes": [
+    "22화 악플",
+    "29화 주소 구매",
+    "32화 면담 후 반성"
+   ],
+   "knows_sanghyeon_is_yoil": null,
+   "source_file": "characters/supporting/kiki.md",
+   "confidence": "COMMUNITY",
+   "verification_status": "NAMU_ONLY",
+   "note": ""
+  },
+  {
+   "id": "R041",
+   "from": "윤선우",
+   "to": "이루하",
+   "direction": "one-way",
+   "type": "스토킹·스케줄 유출",
+   "changes": [
+    "33화 진범으로 드러남"
+   ],
+   "knows_sanghyeon_is_yoil": null,
+   "source_file": "characters/supporting/parang-staff.md",
+   "confidence": "COMMUNITY",
+   "verification_status": "NAMU_ONLY",
+   "note": "정황·대화 내역 근거"
+  }
+ ]
+}

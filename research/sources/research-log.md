@@ -10,12 +10,12 @@
 | 2 | 전체 등장인물 목록 작성 | 🟡 초안 완료 (master-character-list.md). 단독 문서 열람 후 확정 |
 | 3 | 모든 등장인물 상세 조사 | ✅ 1차 완료: main 9, supporting(단독 문서 17명 + 묶음 2개), minor 묶음 1개. 작중 행적 하위 문서는 일부만 열람 |
 | 4 | 한요일 / 김상현 집중 분석 | 🟡 1차 완료: protagonist/kimsanghyeon-hanyoil.md (위키 공백 구간은 다른 자료로 보완 필요) |
-| 5 | 인간관계 데이터베이스 | ⏳ 대기 |
-| 6 | 세계관 및 시간선 | ⏳ 대기 |
-| 7 | 말투 및 감정 분석 | ⏳ 대기 |
-| 8 | AI 재현 테스트 | ⏳ 대기 |
-| 9 | 전체 데이터 검증 | ⏳ 대기 |
-| 10 | 최종 보고서 | ⏳ 대기 |
+| 5 | 인간관계 데이터베이스 | ✅ 완료 (relationships/relationship-database.json, 41관계) |
+| 6 | 세계관 및 시간선 | ✅ 완료 (world/ 4개 파일) |
+| 7 | 말투 및 감정 분석 | ✅ 완료 (dialogue/speech-patterns.md, psychology/emotional-responses.md) |
+| 8 | AI 재현 테스트 | ✅ 완료 (ai-preparation/ 2개 파일) |
+| 9 | 전체 데이터 검증 | ✅ 완료 (verification-report.md) |
+| 10 | 최종 보고서 | ✅ 완료 (final-report.md) |
 
 ---
 
@@ -91,6 +91,11 @@
 - W05 재열람(10.5k자, 인물 목록 문서). 작성: supporting/flaud-staff.md(윤주연, 김자림, 호준, 옥다빈, 정우희), supporting/parang-staff.md(전규완, 한 이사, 계 실장, 윤선우, 주 매니저, BP 매니저, 서태형 보충), minor/minor-characters.md(가족, 학교, NEXT 9, 71화 신규 연습생 등).
 - 새로 확인: 전영웅은 전규완의 아들(W05 각주). 한유연과의 정확한 친척 관계(규완이 삼촌인지)는 미확인 → 확정하지 않음. 전영웅 나이 10세는 W05에서 재확인되지 않아 검증 대상.
 - 남은 항목: 차공원·배효정·정수련 작중 행적, 한요일/인간관계 후반(현유리 이후), 플라우드 엔터·BLUE PLANET·NEXT 9 설정 문서, 71화 신규 연습생 2명 이름.
+
+## 2026-12-12 — PHASE 5~10 (자동 진행)
+- 설정 문서 읽음: BLUE PLANET, 월말 평가, 떡밥(플라우드 엔터 문서는 위키에 없음). 작성: world/world-and-settings.md, monthly-evaluation.md, open-threads.md, timeline.md.
+- relationships/relationship-database.json(41관계), dialogue/speech-patterns.md, psychology/emotional-responses.md, ai-preparation/han-yoil-character-card.md·test-dialogues.md, verification-report.md, final-report.md 작성.
+- 규완·영웅·유연 친족 관계를 W05+W09로 교차 확인(CORROBORATED).
 
 ## 다음 작업 (재개 지점)
 1. PHASE 3 나머지
