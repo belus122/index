@@ -13,7 +13,7 @@
 | 5 | 인간관계 데이터베이스 | ✅ 완료 (relationships/relationship-database.json, 41관계) |
 | 6 | 세계관 및 시간선 | ✅ 완료 (world/ 4개 파일) |
 | 7 | 말투 및 감정 분석 | ✅ 완료 (dialogue/speech-patterns.md, psychology/emotional-responses.md) |
-| 8 | AI 재현 테스트 | 🟡 3차(40개·블라인드) v4 88.75%/92.5%, 실패 0 — 목표 95% 미달, v5 미측정 (test-results.md) |
+| 8 | AI 재현 테스트 | 🟡 3차(40개·블라인드) v4 87.5%/92.5% (실패 1, 보정 후) — 목표 95% 미달, v5 미측정 (test-results.md) |
 | 9 | 전체 데이터 검증 | ✅ 완료 (verification-report.md) |
 | 10 | 최종 보고서 | ✅ 완료 (final-report.md) |
 
