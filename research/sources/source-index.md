@@ -47,6 +47,7 @@
 | W25 | 하진영 / 코트니(…) / 올리비아(…) | namu.wiki 각 단독 문서 | **READ(Chrome)**, 2026-10 | → characters/supporting/ 각 파일 |
 | W26 | 오백준 / 심하연(…) / 구견우 | namu.wiki 각 단독 문서 | **READ(Chrome)**, 2026-10~11 | → characters/supporting/ 각 파일 |
 | W27 | 백상현(…) / 오승도 / 유희나 / 은서영 | namu.wiki 각 단독 문서 | **READ(Chrome)**, 2026-10~11 | → characters/supporting/ 각 파일 |
+| W28 | 김상현(…) 본문·/특징·/인간관계, 한요일 본문·/특징·/인간관계(부분)·/작중 행적(부분) | namu.wiki 각 문서 | **READ(Chrome)**, 2026-09~12 | → characters/protagonist/kimsanghyeon-hanyoil.md |
 
 ## 3. 커뮤니티 / 2차 자료
 
